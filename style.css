@@ -1,0 +1,13 @@
+header{
+    background-color: green;
+}
+
+header a{
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+}
