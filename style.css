@@ -1,5 +1,40 @@
-header{
-    background-color: green;
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    background-color: #8B0A0A;
 }
 
+header  {
+    height: 60px;         
+}
 
+#barre-recherche {
+    width: 300px;          
+    padding: 8px;
+}
+
+#logo-compte {
+    width: 50px;
+    margin-left: auto;     
+}
+
+#logo-panier {
+    width: 50px;
+}
+
+.logo-click {
+    margin-left: auto;  
+    display: flex;
+    gap: 16px;
+}
+
+.logo-site{
+    background-color: #9D7153;
+    height: 60px;
+}
+
+.logo-site img {
+    height: 100%;
+}
