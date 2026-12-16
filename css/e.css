@@ -40,15 +40,19 @@ header  {
 }
 
 section {
-    margin: 10px 50px;
-    background-color: white;
-    padding: 10px;
+    margin: 10px;
+    /* background-color: rgb(233, 170, 170);  */
 }
 
 li{
     display: inline-block;
     text-align: justify center;
-    color: rgb(103, 141, 33);
+    /* background-color: rgb(134, 199, 14); */
     text-align: center;
-    padding: 10px;
+    padding: 2.5px;
+}
+
+ti{
+    font-size: 23px;
+    font-weight: bold;
 }
