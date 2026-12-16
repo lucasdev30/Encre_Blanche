@@ -64,12 +64,13 @@ a{
     
 }
 
+.genres{
+    display: flex;
+    justify-content: space-evenly;
+}
 .genres a{
     background-color: rgb(243, 228, 161);
     padding: 30px 10px;
     font-size: 23px;
-    margin-top: 105px;
-    /* met le truc au milieu */
-    margin-left: auto;
-    margin-right: auto;
+    border-radius: 10px;
 }
