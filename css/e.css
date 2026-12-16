@@ -56,3 +56,15 @@ ti{
     font-size: 23px;
     font-weight: bold;
 }
+
+a{
+    text-decoration: none;
+    color: black;
+    
+}
+
+.genres a{
+    background-color: rgb(243, 228, 161);
+    padding: 10px;
+    font-size: 23px;
+}
