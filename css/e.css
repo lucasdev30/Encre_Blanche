@@ -1,0 +1,75 @@
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 20px;
+    background-color: #8B0A0A;
+}
+
+header  {
+    height: 60px;         
+}
+
+#barre-recherche {
+    width: 300px;          
+    padding: 8px;
+}
+
+#logo-compte {
+    width: 50px;
+    margin-left: auto;     
+}
+
+#logo-panier {
+    width: 50px;
+}
+
+.logo-click {
+    margin-left: auto;  
+    display: flex;
+    gap: 16px;
+}
+
+.logo-site{
+    background-color: #9d7153;
+    height: 60px;
+}
+
+.logo-site img {
+    height: 100%;
+}
+
+section {
+    margin: 10px;
+    /* background-color: rgb(233, 170, 170);  */
+}
+
+li{
+    display: inline-block;
+    text-align: justify center;
+    /* background-color: rgb(134, 199, 14); */
+    text-align: center;
+    padding: 2.5px;
+}
+
+ti{
+    font-size: 23px;
+    font-weight: bold;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    
+    
+}
+
+.genres a{
+    background-color: rgb(243, 228, 161);
+    padding: 30px 10px;
+    font-size: 23px;
+    margin-top: 105px;
+    /* met le truc au milieu */
+    margin-left: auto;
+    margin-right: auto;
+}
