@@ -44,3 +44,11 @@ section {
     background-color: white;
     padding: 10px;
 }
+
+li{
+    display: inline-block;
+    text-align: justify center;
+    color: rgb(103, 141, 33);
+    text-align: right;
+    padding: 10px;
+}
