@@ -61,10 +61,15 @@ a{
     text-decoration: none;
     color: black;
     
+    
 }
 
 .genres a{
     background-color: rgb(243, 228, 161);
-    padding: 10px;
+    padding: 30px 10px;
     font-size: 23px;
+    margin-top: 105px;
+    /* met le truc au milieu */
+    margin-left: auto;
+    margin-right: auto;
 }
