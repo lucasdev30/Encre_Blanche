@@ -11,56 +11,54 @@
 
 <body>
     <header>
+    <button id="burger">☰</button>
 
-
-
-        <input type="checkbox" id="votre_id">
-        <label for="menu-burger"><span></span></label>
-
-
-
-        </nav>
-        <div class="logo-site">
-            <img src="img/logo.svg" alt="">
-        </div>
-
-        <input type="search" id="barre-recherche" placeholder="Recherche">
-
-        <div class="logo-click">
-            <a href="compte.html">
-                <img src="img/compte.svg" id="logo-compte" alt="image de compte">
-            </a>
-
-            <a href="panier.html">
-                <img src="img/panier.svg" id="logo-panier" alt="image de panier">
-            </a>
-        </div>
-
-
-    </header>
-
-  <main class="contenu">
-    <h1>Mon site</h1>
-    <p>Contenu principal de la page.</p>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-colonnes">
-      <div>
-        <h2>Navigation</h2>
-        <ul>
-          <li><a href="/">Accueil</a></li>
-          <li><a href="/services">Services</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Infos</h2>
-        <p><a href="/mentions-legales">Mentions légales</a></p>
-        <p>© 2026 Mon Entreprise</p>
-      </div>
+    <div class="logo-site">
+        <img src="img/logo.svg" alt="Encre Blanche">
     </div>
-  </footer>
+
+    <nav id="menu">
+        <a href="#">Page d'accueil</a>
+        <a href="#">Information</a>
+        <a href="#">À propos</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <input type="search" id="barre-recherche" placeholder="Recherche">
+
+    <div class="logo-click">
+        <a href="compte.html">
+            <img src="img/compte.svg" id="logo-compte" alt="image de compte">
+        </a>
+        <a href="panier.html">
+            <img src="img/panier.svg" id="logo-panier" alt="image de panier">
+        </a>
+    </div>
+</header>
+
+    <main class="main-contener">
+        <h1>Mon site</h1>
+        <p>Contenu principal de la page.</p>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-colonnes">
+            <div>
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="/">Accueil</a></li>
+                    <li><a href="/services">Services</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Infos</h2>
+                <p><a href="/mentions-legales">Mentions légales</a></p>
+                <p>© 2026 Mon Entreprise</p>
+            </div>
+        </div>
+    </footer>
+    <script src="menu_burger.js"></script>
 </body>
 
 </html>

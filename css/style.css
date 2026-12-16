@@ -1,8 +1,15 @@
+.main-contener {
+    width: calc(100% - 160px);
+    margin-left: 80px;
+}
+
+
+
 header {
     display: flex;
     align-items: center;
     gap: 20px;
-    padding: 10px 20px;
+    padding: 50px 20px;
     background-color: #8B0A0A;
 }
 
