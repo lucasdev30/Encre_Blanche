@@ -49,8 +49,23 @@ header {
     height: 100%;
 }
 
-.recommandations{
-    margin-top: 50px;
+
+
+.recommandations ul {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 0;
+}
+
+
+
+.recommandations img {
+    height: 230px;
+    object-fit: cover;  
+}
+
+.recommandations h2{
+    padding: 20px 0px;
 }
 
 li{
