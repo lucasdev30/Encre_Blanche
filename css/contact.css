@@ -69,3 +69,30 @@ input{
     margin: 5px;
     border-radius: 5px;
 }
+
+.mes{
+    width: 700px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+}
+
+ne,obj,env{
+    display: flex;
+    justify-content: center;
+}
+
+.env{
+    display: flex;
+    justify-content: center;
+}
+
+.obj{
+    width: 700px;
+    display: flex;
+    justify-content: center;
+}
+
+.email{
+    width:440px
+}
