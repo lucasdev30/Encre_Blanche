@@ -1,0 +1,28 @@
+.footer-colonnes {
+    display: flex;
+    flex-direction: row;
+    background-color: #8B0A0A;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.espace {
+display: flex;
+gap: 60px;
+margin-right: 320px;
+
+}
+
+
+p,h3,h4,a {
+ color: #FFFFFF;
+}
+
+a{
+    text-decoration: none;
+}
+
+#image {
+    width: 200px;
+    margin: 0 0 auto 0;
+}
