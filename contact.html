@@ -51,28 +51,34 @@
     <p>Contenu principal de la page.</p>
     </section>
 
-    <section>
+    <section class="formulaire">
     <h2>Formulaire de contact</h2>
     <form action="/ma-page-de-traitement" method="post">
-        <ne>
-            <label for="nom">Nom:</label>
-            <input type="text" id="nom"/>
-        
-            <label for="email">Email:</label>
-            <input class="email" type="text" id="email"/>
-        </ne>
+        <div class="flex">
+            <div class="nom">
+                <label for="nom">Nom:</label>
+                <input type="text" id="nom"/>
+            </div>
+            <div class="mail">
+                <label for="email">Email:</label>
+                <input class="email" type="text" id="email"/>
+            </div>
+        </div>
         <br>
-        <obj>
+        <div class="flex">
             <label for="objet">Objet:</label>
             <input class="obj" type="text" id="objet"/>
-        </obj>
+        </div>
         <br>
-        <mes>
-        <label for="message">Message:</label><br>
-        <input class="mes" type="text" id="message"/>
-        </mes>
+        <div class="flex me">
+            <label for="message">Message:</label><br>
+            <input class="mes" type="text" id="message"/>
+        </div>
         <br>
-        <input class="env" type="submit" value="Envoyer">
+        
+        <div class="flex en">
+            <input class="env" type="submit" value="Envoyer">
+        </div>
     </form>
     </section>
     <section>
