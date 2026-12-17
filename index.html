@@ -5,59 +5,109 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Encre Blanche</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/e.css">
     <link rel="stylesheet" href="css/menu_burger.css">
 </head>
 
 <body>
     <header>
-    <button id="burger">☰</button>
+        <button id="burger">☰</button>
 
-    <div class="logo-site">
-        <img src="img/logo.svg" alt="Encre Blanche">
-    </div>
+        <div class="logo-site">
+            <img src="img/logo.svg" alt="Encre Blanche">
+        </div>
 
-    <nav id="menu">
-        <a href="#">Page d'accueil</a>
-        <a href="#">Information</a>
-        <a href="#">À propos</a>
-        <a href="#">Contact</a>
-    </nav>
+        <nav id="menu">
+            <a href="#">Page d'accueil</a>
+            <a href="#">Information</a>
+            <a href="#">À propos</a>
+            <a href="#">Contact</a>
+        </nav>
 
         <input type="search" id="barre-recherche" placeholder="Recherche">
 
-    <div class="logo-click">
-        <a href="compte.html">
-            <img src="img/compte.svg" id="logo-compte" alt="image de compte">
-        </a>
-        <a href="panier.html">
-            <img src="img/panier.svg" id="logo-panier" alt="image de panier">
-        </a>
-    </div>
-</header>
-
-  <main class="contenu">
-    <h1>Mon site</h1>
-    <p>Contenu principal de la page.</p>
-  </main>
-
-    <footer class="footer">
-        <div class="footer-colonnes">
-            <div>
-                <h2>Navigation</h2>
-                <ul>
-                    <li><a href="/">Accueil</a></li>
-                    <li><a href="/services">Services</a></li>
-                    <li><a href="/contact">Contact</a></li>
-                </ul>
-            </div>
-            <div>
-                <h2>Infos</h2>
-                <p><a href="/mentions-legales">Mentions légales</a></p>
-                <p>© 2026 Mon Entreprise</p>
-            </div>
+        <div class="logo-click">
+            <a href="compte.html">
+                <img src="img/compte.svg" id="logo-compte" alt="image de compte">
+            </a>
+            <a href="panier.html">
+                <img src="img/panier.svg" id="logo-panier" alt="image de panier">
+            </a>
         </div>
-    </footer>
+    </header>
+
+    <main class="main-contener">
+        <section>
+
+            <h2>Recommandations</h2>
+            <ul>
+                <li>
+                    <figure>
+                        <img src="img/livre1.jpg" alt="Farenheit 451" width="150">
+                        <figcaption>
+                            <ti>Farenheit 451</ti><br>Ray Bradbury<br> 14,99 €
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="img/livre2.jpg" alt="A.N.G.E 1 Antichristus" width="150">
+                        <figcaption>
+                            <ti>A.N.G.E 1 Antichristus</ti><br>Anne Robillard<br> 10,90 €
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="img/livre3.jpg" alt="Regarde toi qui meurs" width="150">
+                        <figcaption>
+                            <ti>Regarde toi qui meurs</ti><br> Brigitte Friang <br> 15,99 €
+                        </figcaption>
+                    </figure>
+                </li>
+
+                <li>
+                    <figure>
+                        <img src="img/livre4.jpg" alt="Astérix et Cléopâtre" width="150">
+                        <figcaption>
+                            <ti>Astérix et Cléopâtre</ti><br>René Goscinny<br> 8,95 €
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <img src="img/livre5.jpg" alt="La ligne verte" width="150">
+                        <figcaption>
+                            <ti>La ligne verte</ti><br> Stephen King <br> 12,99 €
+                        </figcaption>
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h2><a href="/genres">Genres</a></h2>
+            <ul class="genres">
+
+                <li><a href="/genres/romans">Romans</a></li>
+                <li><a href="/genres/fantasy&sf">Fantasy & SF</a></li>
+                <li><a href="/genres/policier&thriller">Policier & Thriller</a></li>
+                <li><a href="/genres/histoires-vraies">Histoires vraies</a></li>
+                <li><a href="/genres/bd&humour">BD & humour</a></li>
+                <li><a href="/genres/manga">Manga</a></li>
+                <li><a href="/genres/jeunesse">Jeunesse</a></li>
+                <li><a href="/genres/enfants">Enfants</a></li>
+                <li><a href="/genres/encyclopedies">Documentation</a></li>
+
+
+            </ul>
+        </section>
+        <section>
+            <h3>Infos pratiques</h3>
+            <p>infos pratiques</p>
+        </section>
+    </main>
+
+
     <script src="menu_burger.js"></script>
 </body>
 
