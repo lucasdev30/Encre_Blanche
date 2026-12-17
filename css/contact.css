@@ -32,6 +32,13 @@ form {
    
 }
 
+.back{
+    background-color:#9D7153;
+    border-radius: 10px;
+    padding: 10px 40px 20px 40px;
+    margin: 20px;
+}
+
 .mes{
     height: 200px;
 }
@@ -75,4 +82,8 @@ input{
 
 .en{
     justify-content: flex-end;
+}
+
+iframe{
+    border-radius: 10px;
 }
