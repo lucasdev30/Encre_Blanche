@@ -3,6 +3,9 @@
     margin-left: 80px;
 }
 
+.espace {
+    margin-bottom: 100px;
+}
 
 header {
     display: flex;
@@ -11,6 +14,8 @@ header {
     gap: 20px;      
     padding: 50px 20px;
     background-color: #8B0A0A;
+    position: sticky;
+    top: 0;  
 }
 
 
@@ -44,7 +49,9 @@ header {
     height: 100%;
 }
 
-
+.recommandations{
+    margin-top: 50px;
+}
 
 li{
     display: inline-block;
@@ -64,9 +71,7 @@ a{
 
 .genres a{
     background-color: rgb(243, 228, 161);
-    padding: 30px 10px;
-    font-size: 23px;
-    margin-top: 105px;
-    margin-left: auto;
-    margin-right: auto;
+    padding: 30px ;
+    font-size: 30px;
+
 }
