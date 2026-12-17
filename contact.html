@@ -15,7 +15,9 @@
         <button id="burger">☰</button>
 
         <div class="logo-site">
-            <img src="img/logo.svg" alt="Encre Blanche">
+            <a href="index.html">
+                <img src="img/logo.svg" alt="Encre Blanche">
+            </a>
         </div>
 
         <nav id="menu">
@@ -57,58 +59,45 @@
             <p>Contenu principal de la page.</p>
         </section>
 
-        <section>
-            <h2>Formulaire de contact</h2>
-            <form action="/ma-page-de-traitement" method="post">
-                <ne>
-                    <label for="nom">Nom:</label>
-                    <input type="text" id="nom" />
-
-                    <label for="email">Email:</label>
-                    <input class="email" type="text" id="email" />
-                </ne>
-                <br>
-                <obj>
-                    <label for="objet">Objet:</label>
-                    <input class="obj" type="text" id="objet" />
-                </obj>
-                <br>
-                <mes>
-                    <label for="message">Message:</label><br>
-                    <input class="mes" type="text" id="message" />
-                </mes>
-                <br>
-                <input class="env" type="submit" value="Envoyer">
-            </form>
-        </section>
-        <section>
-            <!-- inserer plan google maps -->
-            <h2>S'y rendre</h2>
-            <section>
-                <h3>Infos pratiques</h3>
-                <p>infos pratiques</p>
-            </section>
-
-    </main>
-
-    <footer class="footer">
-        <div class="footer-colonnes">
-            <div>
-                <h2>Navigation</h2>
-                <ul>
-                    <li><a href="/">Accueil</a></li>
-                    <li><a href="/services">Services</a></li>
-                    <li><a href="/contact">Contact</a></li>
-                </ul>
+    <section class="formulaire">
+    <h2>Formulaire de contact</h2>
+    <form action="/ma-page-de-traitement" method="post">
+        <div class="flex">
+            <div class="nom">
+                <label for="nom">Nom:</label>
+                <input type="text" id="nom"/>
             </div>
-            <div>
-                <h2>Infos</h2>
-                <p><a href="/mentions-legales">Mentions légales</a></p>
-                <p>© 2026 Mon Entreprise</p>
+            <div class="mail">
+                <label for="email">Email:</label>
+                <input class="email" type="text" id="email"/>
             </div>
         </div>
-    </footer>
-    <script src="menu_burger.js"></script>
+        <br>
+        <div class="flex">
+            <label for="objet">Objet:</label>
+            <input class="obj" type="text" id="objet"/>
+        </div>
+        <br>
+        <div class="flex me">
+            <label for="message">Message:</label><br>
+            <input class="mes" type="text" id="message"/>
+        </div>
+        <br>
+        
+        <div class="flex en">
+            <input class="env" type="submit" value="Envoyer">
+        </div>
+    </form>
+    </section>
+    <section>
+    <!-- inserer plan google maps -->
+    <h2>S'y rendre</h2>
+    <section>
+        <h3>Infos pratiques</h3>
+        <p>infos pratiques</p>
+    </section>
+    
+  </main>
 
 </body>
 

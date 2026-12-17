@@ -49,8 +49,23 @@ header {
     height: 100%;
 }
 
-.recommandations{
-    margin-top: 50px;
+
+
+.recommandations ul {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    padding: 0;
+}
+
+
+
+.recommandations img {
+    height: 230px;
+    object-fit: cover;  
+}
+
+.recommandations h2{
+    padding: 20px 0px;
 }
 
 li{
@@ -69,9 +84,31 @@ a{
     
 }
 
-.genres a{
-    background-color: rgb(243, 228, 161);
-    padding: 30px ;
-    font-size: 30px;
 
+
+.genres ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);  
+    gap: 10px;
+    padding: 0;
+}
+
+.genres ul a {
+    display: block;
+    height: 120px;
+    line-height: 120px;
+    text-align: center;
+    font-size: 24px;
+    background-color: #b4b3b2;
+    border-radius: 10px;
+}
+
+.genres h2{
+    padding: 40px 0px ;
+}
+
+.genres ul a:hover {
+    background-color: #8B0A0A;  
+    color: white;           
+    transition: 0.3s;    
 }
