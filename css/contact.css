@@ -12,9 +12,11 @@ a{
     
 } */
 
-input{
+input, textarea{
     margin: 5px;
     border-radius: 5px;
+    border: 1px solid #8B0A0A;
+    flex:1;
 } 
 .formulaire {
     display: flex;
@@ -71,10 +73,7 @@ label{
     /* background-color: rgb(42, 138, 98); */
 }
 
-input{
-    flex:1;
-    /* background-color: rgb(138, 120, 42); */
-}
+
 
 .env{
     flex:0.1;
