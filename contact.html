@@ -6,102 +6,110 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/e.css">
     <link rel="stylesheet" href="css/menu_burger.css">
     <link rel="stylesheet" href="css/contact.css">
 </head>
 
 <body>
     <header>
+        <button id="burger">☰</button>
 
-
-
-        <input type="checkbox" id="votre_id">
-        <label for="menu-burger"><span></span></label>
-
-
-
-        </nav>
         <div class="logo-site">
-            <img src="img/logo.svg" alt="">
+            <img src="img/logo.svg" alt="Encre Blanche">
         </div>
 
-        <input type="search" id="barre-recherche" placeholder="Recherche">
-        <img src="img/panier.svg" alt="">
-        
-    </header>
+        <nav id="menu">
+            <a href="index.html">Page d'accueil</a>
+            <a href="#">Information</a>
+            <a href="#">À propos</a>
+            <a href="contact.html">Contact</a>
+        </nav>
 
+        <input type="search" id="barre-recherche" placeholder="Recherche">
 
         <div class="logo-click">
             <a href="compte.html">
                 <img src="img/compte.svg" id="logo-compte" alt="image de compte">
             </a>
-
             <a href="panier.html">
                 <img src="img/panier.svg" id="logo-panier" alt="image de panier">
             </a>
         </div>
+    </header>
+
+
+    <div class="logo-click">
+        <a href="compte.html">
+            <img src="img/compte.svg" id="logo-compte" alt="image de compte">
+        </a>
+
+        <a href="panier.html">
+            <img src="img/panier.svg" id="logo-panier" alt="image de panier">
+        </a>
+    </div>
 
 
     </header>
 
-  <main class="contenu">
-    <section>
-    <h2>Contact</h2>
-    <p>Contenu principal de la page.</p>
-    </section>
+    <main class="contenu">
+        <section>
+            <h2>Contact</h2>
+            <p>Contenu principal de la page.</p>
+        </section>
 
-    <section>
-    <h2>Formulaire de contact</h2>
-    <form action="/ma-page-de-traitement" method="post">
-        <ne>
-            <label for="nom">Nom:</label>
-            <input type="text" id="nom"/>
-        
-            <label for="email">Email:</label>
-            <input class="email" type="text" id="email"/>
-        </ne>
-        <br>
-        <obj>
-            <label for="objet">Objet:</label>
-            <input class="obj" type="text" id="objet"/>
-        </obj>
-        <br>
-        <mes>
-        <label for="message">Message:</label><br>
-        <input class="mes" type="text" id="message"/>
-        </mes>
-        <br>
-        <input class="env" type="submit" value="Envoyer">
-    </form>
-    </section>
-    <section>
-    <!-- inserer plan google maps -->
-    <h2>S'y rendre</h2>
-    <section>
-        <h3>Infos pratiques</h3>
-        <p>infos pratiques</p>
-    </section>
-    
-  </main>
+        <section>
+            <h2>Formulaire de contact</h2>
+            <form action="/ma-page-de-traitement" method="post">
+                <ne>
+                    <label for="nom">Nom:</label>
+                    <input type="text" id="nom" />
 
-  <footer class="footer">
-    <div class="footer-colonnes">
-      <div>
-        <h2>Navigation</h2>
-        <ul>
-          <li><a href="/">Accueil</a></li>
-          <li><a href="/services">Services</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Infos</h2>
-        <p><a href="/mentions-legales">Mentions légales</a></p>
-        <p>© 2026 Mon Entreprise</p>
-      </div>
-    </div>
-  </footer>
+                    <label for="email">Email:</label>
+                    <input class="email" type="text" id="email" />
+                </ne>
+                <br>
+                <obj>
+                    <label for="objet">Objet:</label>
+                    <input class="obj" type="text" id="objet" />
+                </obj>
+                <br>
+                <mes>
+                    <label for="message">Message:</label><br>
+                    <input class="mes" type="text" id="message" />
+                </mes>
+                <br>
+                <input class="env" type="submit" value="Envoyer">
+            </form>
+        </section>
+        <section>
+            <!-- inserer plan google maps -->
+            <h2>S'y rendre</h2>
+            <section>
+                <h3>Infos pratiques</h3>
+                <p>infos pratiques</p>
+            </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-colonnes">
+            <div>
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href="/">Accueil</a></li>
+                    <li><a href="/services">Services</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h2>Infos</h2>
+                <p><a href="/mentions-legales">Mentions légales</a></p>
+                <p>© 2026 Mon Entreprise</p>
+            </div>
+        </div>
+    </footer>
+    <script src="menu_burger.js"></script>
+
 </body>
 
 </html>
