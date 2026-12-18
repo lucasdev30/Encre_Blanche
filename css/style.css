@@ -103,7 +103,7 @@ a{
     line-height: 120px;
     text-align: center;
     font-size: 24px;
-    background-color: #b4b3b2;
+    background-color: #9D7153;
     border-radius: 10px;
 }
 
@@ -113,7 +113,7 @@ a{
 
 .genres ul a:hover {
     background-color: #8B0A0A;  
-    color: white;           
+    color: rgb(251, 247, 247);           
     transition: 0.3s;    
 }
 
