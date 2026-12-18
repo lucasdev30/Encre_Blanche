@@ -6,7 +6,9 @@ burger.addEventListener('click', () => {
 });
 
 document.addEventListener('click', (event) => {
-  if (!menu.contains(event.target) && !burger.contains(event.target)) {
+  if (burger.contains(event.target)) return;
+  if (!menu.contains(event.target) || event.target.tagName === 'A') {
     menu.classList.remove('ouvert');
   }
 });
+

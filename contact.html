@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
+    <title>Contact – Encre Blanche</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/menu_burger.css">
     <link rel="stylesheet" href="css/contact.css">
@@ -22,10 +22,10 @@
         </div>
 
         <nav id="menu">
-            <a href="index.html">Page d'accueil</a>
-            <a href="#">Information</a>
-            <a href="#">À propos</a>
-            <a href="contact.html">Contact</a>
+            <a href="index.html">Accueil</a>
+            <a href="index.html#recommandations">Recommandations</a>
+            <a href="index.html#genres">Genres</a>
+            <a href="contact.html">Contact &amp; Infos pratiques</a>
         </nav>
 
         <input type="search" id="barre-recherche" placeholder="Recherche">
@@ -40,25 +40,7 @@
         </div>
     </header>
 
-
-    <div class="logo-click">
-        <a href="compte.html">
-            <img src="img/compte.svg" id="logo-compte" alt="image de compte">
-        </a>
-
-        <a href="panier.html">
-            <img src="img/panier.svg" id="logo-panier" alt="image de panier">
-        </a>
-    </div>
-
-
-    </header>
-
     <main class="contenu">
-        <!-- <section>
-            <h2>Contact</h2>
-            <p>Contenu principal de la page.</p>
-        </section> -->
 
         <section class="formulaire">
             <div class="back">
@@ -67,17 +49,17 @@
                     <div class="flex">
                         <div class="nom">
                             <label for="nom">Nom:</label>
-                            <input type="text" id="nom" />
+                            <input type="text" id="nom" name="nom" />
                         </div>
                         <div class="mail">
                             <label for="email">Email:</label>
-                            <input class="email" type="text" id="email" />
+                            <input class="email" type="email" id="email" name="email" />
                         </div>
                     </div>
                     <br>
                     <div class="flex">
                         <label for="objet">Objet:</label>
-                        <input class="obj" type="text" id="objet" />
+                        <input class="obj" type="text" id="objet" name="objet" />
                     </div>
                     <br>
                     <div class="flex me">
@@ -85,18 +67,18 @@
                         <textarea class="mes" id="message" name="message" rows="4" cols="50"></textarea>
                     </div>
                     <br>
-
-                    <div class="flex en">
+                    <div class="flex">
                         <input class="env" type="submit" value="Envoyer">
                     </div>
                 </form>
             </div>
         </section>
+
         <section class="loc">
-            <!-- inserer plan google maps -->
             <div class="map">
                 <h2>S'y rendre</h2>
                 <iframe
+                    title="Plan d'accès à la librairie Encre Blanche"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57905.67352340517!2d-0.6840334055869918!3d44.805214673256046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd54d8fa6811a0d7%3A0x42e2c614301377cf!2sLibrairie%20Encre%20Blanche!5e0!3m2!1sfr!2sru!4v1797514684033!5m2!1sfr!2sru"
                     width="700" height="350" allowfullscreen="" loading="lazy"
                     referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -109,62 +91,56 @@
             </div>
         </section>
 
-
-        <footer class="footer-colonnes">
-            <div class="footer-logo">
-                <img id="image" src="img/logo_encre.png" alt="">
-
-            </div>
-            <div class="espace">
-                <div>
-                    <h3 class="contact">Nous contacter</h3>
-
-                    <p>05 56 45 19 02</p>
-                    <p>contact@librairie-encreblanche.fr</p>
-                    <a href="/contact.html">Formulaire de contact</a>
-
-
-
-                </div>
-
-                <div class="infos">
-                    <h4 class="infos">Infos pratiques</h2>
-                        <a href="/conditions-générales">Conditions générales</a>
-                        <p><a href="/mentions-legales">Mentions légales</a></p>
-                        <a href="/accesibilité">Accessibilité</a>
-                        <br>
-                        <br>
-                        <a href="/donnéespersonnelles">Données personelles</a>
-                        <p>© 2026 Mon Entreprise</p>
-                </div>
-                <div class="horaires">
-                    <h4 class="horaires">Horaires</h4>
-                    <p> Lundi Fermé </p>
-                    <p> Mardi 10:00 - 19:00 </p>
-                    <p> Mercredi 10:00 - 19:00 </p>
-                    <p> Jeudi 10:00 - 19:00 </p>
-                    <p> Vendredi 10:00 - 19:00 </p>
-                    <p> Samedi 10:00 - 19:00 </p>
-                    <p> Dimanche Fermé </p>
-                </div>
-
-                <div class="reseaux-sociaux">
-                    <h4 class="reseaux sociaux">Nos réseaux sociaux</h4>
-                    <a href="https://www.instragram.com/librairie.encreblanche">
-                        <img src="img/logo_insta.png" alt="logo instagram">
-                    </a>
-                    <br>
-                    <a href="https://www.facebook.com/people/Librairie-Encre-Blanche/61553555134889/">
-                        <img src="img/logo_facebook.png" alt="logo instagram">
-                    </a>
-                </div>
-            </div>
-
-        </footer>
-
     </main>
-    <script src="menu_burger.js"></script>
 
+    <footer class="footer-colonnes">
+        <div class="footer-logo">
+            <img id="image" src="img/logo_encre.png" alt="Logo Encre Blanche">
+        </div>
+        <div class="espace">
+            <div>
+                <h3 class="contact">Nous contacter</h3>
+                <p>05 56 45 19 02</p>
+                <p>contact@librairie-encreblanche.fr</p>
+                <a href="contact.html">Formulaire de contact</a>
+            </div>
+
+            <div class="infos">
+                <h4 class="infos">Infos pratiques</h4>
+                <a href="/conditions-générales">Conditions générales</a>
+                <p><a href="/mentions-legales">Mentions légales</a></p>
+                <a href="/accesibilité">Accessibilité</a>
+                <br>
+                <br>
+                <a href="/donnéespersonnelles">Données personnelles</a>
+                <p>© 2026 Mon Entreprise</p>
+            </div>
+
+            <div class="horaires">
+                <h4 class="horaires">Horaires</h4>
+                <p>Lundi Fermé</p>
+                <p>Mardi 10:00 - 19:00</p>
+                <p>Mercredi 10:00 - 19:00</p>
+                <p>Jeudi 10:00 - 19:00</p>
+                <p>Vendredi 10:00 - 19:00</p>
+                <p>Samedi 10:00 - 19:00</p>
+                <p>Dimanche Fermé</p>
+            </div>
+
+            <div class="reseaux-sociaux">
+                <h4 class="reseaux-sociaux">Nos réseaux sociaux</h4>
+                <a href="https://www.instagram.com/librairie.encreblanche">
+                    <img src="img/logo_insta.png" alt="logo instagram">
+                </a>
+                <br>
+                <a href="https://www.facebook.com/people/Librairie-Encre-Blanche/61553555134889/">
+                    <img src="img/logo_facebook.png" alt="logo facebook">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu_burger.js"></script>
 </body>
 
 </html>
